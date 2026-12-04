@@ -1,0 +1,20 @@
+{
+  "name": "breathe",
+  "package": "breathe",
+  "version": "1.0.0",
+  "title": "مكتبة breathe — مكتبة breathe للغة APL للغة APL",
+  "description": "مكتبة breathe للغة APL. كلمات عربية للغة APL تلف حزمة breathe.",
+  "entry": "breathe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "breathe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "breathe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-breathe"
+}
